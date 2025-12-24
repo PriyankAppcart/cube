@@ -15,7 +15,7 @@ dependencies:
   get_storage: ^2.1.1
   google_fonts: ^6.2.1
   http: ^1.4.0
-  intl: ^0.20.2
+  intl: 0.19.0
   shimmer: ^3.0.0
 
 dev_dependencies:
@@ -45,7 +45,7 @@ flutter_icons:
 
 flutter_native_splash:
   color: "#01205D" #
-  image: assets/images/logo.png
+  image: assets/images/cubeSplash.png
   android: true
   ios: true
   fullscreen: true

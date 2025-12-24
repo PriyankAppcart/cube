@@ -1,0 +1,2 @@
+C:/Kumar Project/cube-App/android/app/.cxx/RelWithDebInfo/5b4f1e4z/x86/CMakeFiles/edit_cache.dir
+C:/Kumar Project/cube-App/android/app/.cxx/RelWithDebInfo/5b4f1e4z/x86/CMakeFiles/rebuild_cache.dir
